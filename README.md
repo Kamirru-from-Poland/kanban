@@ -1,2 +1,2 @@
 # kanban
-hi
+Project for University
