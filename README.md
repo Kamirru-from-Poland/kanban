@@ -1,2 +1,2 @@
 # kanban
-Project for University
+Project for University WSB
